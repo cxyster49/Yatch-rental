@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a3a58" />
+      <stop offset="100%" stop-color="#1d6d9d" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg1)" />
+  <path d="M140 540 C260 460 420 430 620 490 C820 550 980 540 1040 530 L1080 540 L1080 580 L120 580 L140 540 Z" fill="#dbe9f6" />
+  <path d="M220 560 L280 420 L440 400 L540 420 L560 520 L620 540 L620 520 L560 500 L460 480 L320 500 Z" fill="#ffffff" opacity="0.92" />
+  <circle cx="520" cy="440" r="20" fill="#0a3a58" />
+  <text x="80" y="180" fill="#f7f3eb" font-size="64" font-family="Arial, sans-serif" font-weight="700">Sunseeker 95</text>
+  <text x="80" y="260" fill="#c8dff0" font-size="32" font-family="Arial, sans-serif">Luxury motor yacht</text>
+</svg>

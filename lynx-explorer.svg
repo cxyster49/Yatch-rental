@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#112d4a" />
+      <stop offset="100%" stop-color="#2f6a9f" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg3)" />
+  <path d="M160 570 C320 520 510 500 710 520 C910 540 1010 560 1080 575 L1100 620 L100 620 Z" fill="#dbe7f5" />
+  <path d="M260 580 L360 450 L560 430 L690 440 L720 530 L780 550 L790 530 L740 520 L620 500 L450 520 Z" fill="#ffffff" opacity="0.9" />
+  <circle cx="620" cy="430" r="22" fill="#112d4a" />
+  <text x="80" y="180" fill="#f8f8f3" font-size="64" font-family="Arial, sans-serif" font-weight="700">Lynx Explorer</text>
+  <text x="80" y="260" fill="#cddaf3" font-size="32" font-family="Arial, sans-serif">Explorer yacht</text>
+</svg>

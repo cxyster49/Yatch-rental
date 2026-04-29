@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brown's Yacht Rentals</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="home">
+    <div class="logo">BROWNS YACHTS</div>
+    <nav class="nav-bar">
+      <a href="#home">Home</a>
+      <a href="#yachts">Yachts</a>
+      <a href="#services">Why Us</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="mobile-menu" aria-label="Open navigation">☰</button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Luxury Charter & Rental</p>
+      <h1>Set Sail on Your Next Adventure</h1>
+      <p>Premium yacht rentals, curated charters and bespoke itineraries for private groups.</p>
+      <div class="hero-actions">
+        <a href="#yachts" class="btn btn-primary">View Yachts</a>
+        <a href="#contact" class="btn btn-secondary">Book a Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section services" id="services">
+    <div class="section-header">
+      <h2>Why Choose Brown's</h2>
+      <p>Luxury, safety, and concierge-level service on every voyage.</p>
+    </div>
+    <div class="service-grid">
+      <article class="service-card">
+        <h3>World-Class Fleet</h3>
+        <p>Choose from premium motor yachts, sailing yachts and explorer vessels across the Mediterranean and Caribbean.</p>
+      </article>
+      <article class="service-card">
+        <h3>Tailored Charters</h3>
+        <p>Custom itineraries, gourmet dining, water sports and private crew to match your group’s style.</p>
+      </article>
+      <article class="service-card">
+        <h3>Seamless Planning</h3>
+        <p>One-point concierge for transfers, provisioning, on-board experiences and yacht crew coordination.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section yachts" id="yachts">
+    <div class="section-header">
+      <h2>Featured Yacht Rentals</h2>
+      <p>Handpicked vessels ready for your next adventure.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <img src="images/sunseeker-95.svg" alt="Sunseeker 95 luxury motor yacht" />
+        <div class="card-body">
+          <span class="badge">Luxury Motor Yacht</span>
+          <h3>Sunseeker 95</h3>
+          <p>29m motor yacht | 6 guests | 4 cabins</p>
+          <span>From ₹32,00,000 / week</span>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/pershing-9x.svg" alt="Pershing 9X sport yacht deck" />
+        <div class="card-body">
+          <span class="badge">Sport Yacht</span>
+          <h3>Pershing 9X</h3>
+          <p>27m sport yacht | 8 guests | crew included</p>
+          <span>From ₹28,00,000 / week</span>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/lynx-explorer.svg" alt="Lynx Explorer mega yacht at sea" />
+        <div class="card-body">
+          <span class="badge">Explorer Yacht</span>
+          <h3>Lynx Explorer</h3>
+          <p>40m explorer yacht | 10 guests | adventure-ready</p>
+          <span>From ₹46,00,000 / week</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section gallery" id="gallery">
+    <div class="section-header">
+      <h2>Visual Gallery</h2>
+      <p>Browse stunning yachts, luxurious interiors, and warm sea views.</p>
+    </div>
+    <div class="gallery-grid">
+      <article class="gallery-card">
+        <img src="images/gallery-deck.svg" alt="Yacht deck lounge at sunset" />
+        <div class="gallery-overlay">Deck | Sunset Lounge</div>
+      </article>
+      <article class="gallery-card">
+        <img src="images/gallery-cabin.svg" alt="Luxury yacht cabin interior" />
+        <div class="gallery-overlay">Interior | Elegant Cabin</div>
+      </article>
+      <article class="gallery-card">
+        <img src="images/gallery-water.svg" alt="Yacht cruising on open blue water" />
+        <div class="gallery-overlay">Ocean | Open Water</div>
+      </article>
+      <article class="gallery-card">
+        <img src="images/gallery-sunset.svg" alt="Yacht silhouette at sunset" />
+        <div class="gallery-overlay">Sunset | Evening Cruise</div>
+      </article>
+      <article class="gallery-card">
+        <img src="images/gallery-beach.svg" alt="Yacht anchored near tropical beach" />
+        <div class="gallery-overlay">Destination | Private Beach</div>
+      </article>
+      <article class="gallery-card">
+        <img src="images/gallery-pool.svg" alt="Yacht pool deck with lounge area" />
+        <div class="gallery-overlay">Amenities | Pool Deck</div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section testimonials" id="testimonials">
+    <div class="section-header">
+      <h2>Client Stories</h2>
+      <p>Trusted by families, executives, and unforgettable events.</p>
+    </div>
+    <div class="testimonial-grid">
+      <article class="testimonial-card">
+        <p>"The team crafted the perfect Mediterranean escape with crew and private chef included. Every detail was flawless."</p>
+        <strong>— Elena R.</strong>
+      </article>
+      <article class="testimonial-card">
+        <p>"Fast booking, great yacht, and the service onboard was exceptional. Highly recommended for luxury charters."</p>
+        <strong>— Marco S.</strong>
+      </article>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="section-header">
+      <h2>Book Your Yacht</h2>
+      <p>Tell us your travel dates and preferences, and we’ll take care of the rest.</p>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <div class="form-grid">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          Destination
+          <input type="text" name="destination" placeholder="Mediterranean, Caribbean…" required>
+        </label>
+        <label>
+          Travel Dates
+          <input type="text" name="dates" placeholder="Aug 10 - Aug 17" required>
+        </label>
+      </div>
+      <label class="message-field">
+        Message
+        <textarea name="message" rows="5" placeholder="Any special requests?"></textarea>
+      </label>
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary">Send Inquiry</button>
+        <p class="form-status" id="formStatus"></p>
+      </div>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <div>
+      <p>© 2026 Brown's Yacht Rentals</p>
+      <p>Private charters • Luxury events • Global service</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

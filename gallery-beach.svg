@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e4c6f" />
+      <stop offset="100%" stop-color="#5b8cb2" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg8)" />
+  <rect x="0" y="560" width="1200" height="240" fill="#f8d7a7" />
+  <path d="M0 620 Q220 580 440 620 T880 620 Q1000 640 1200 620 L1200 800 L0 800 Z" fill="#fef0d5" />
+  <path d="M320 640 L400 520 L520 560 L600 520 L660 540 L720 520 L840 560" stroke="#f5d5b2" stroke-width="18" fill="none" />
+  <text x="80" y="180" fill="#f8f3e8" font-size="60" font-family="Arial, sans-serif" font-weight="700">Private Beach</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14496d" />
+      <stop offset="100%" stop-color="#3d7aad" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg9)" />
+  <rect x="180" y="320" width="840" height="260" rx="60" fill="#e7f5ff" />
+  <rect x="260" y="380" width="240" height="120" rx="30" fill="#d4e9fb" />
+  <rect x="660" y="380" width="240" height="120" rx="30" fill="#d4e9fb" />
+  <rect x="430" y="320" width="340" height="120" rx="40" fill="#b8d9f4" />
+  <text x="80" y="180" fill="#eef6fb" font-size="60" font-family="Arial, sans-serif" font-weight="700">Pool Deck</text>
+</svg>

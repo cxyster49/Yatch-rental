@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f3c5a" />
+      <stop offset="100%" stop-color="#165c8b" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg2)" />
+  <path d="M150 560 C290 500 460 470 660 500 C860 530 980 550 1060 560 L1080 600 L120 600 Z" fill="#e8f0fb" />
+  <path d="M250 570 L340 430 L520 410 L640 420 L680 520 L730 540 L740 520 L690 500 L560 480 L430 500 Z" fill="#ffffff" opacity="0.88" />
+  <circle cx="580" cy="420" r="18" fill="#0f3c5a" />
+  <text x="70" y="180" fill="#f5f5ef" font-size="64" font-family="Arial, sans-serif" font-weight="700">Pershing 9X</text>
+  <text x="70" y="260" fill="#c9dbf2" font-size="32" font-family="Arial, sans-serif">Sport yacht</text>
+</svg>
